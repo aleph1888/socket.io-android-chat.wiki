@@ -24,6 +24,7 @@ http://stackoverflow.com/questions/36829837/native-android-webrtc-application-de
 */
 compile 'io.pristine:libjingle:9694@aar'
 ```
+Also official: [libjingle peerconnection](https://code.google.com/p/webrtc/).
 
 Or consider to use native API such as [webrtc-build-scripts](https://github.com/pristineio/webrtc-build-scripts).
 
