@@ -9,7 +9,9 @@ Goal
 
 Current goal is to add some extension to [socket.io-client-java](https://github.com/socketio/socket.io-client-java) just to parse [Javascript P2P client](https://github.com/aleph1888/socket.io-p2p). Same way as it is done in original.
 
-Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC) and [/questions/36829837/native-android-webrtc-application-development](http://stackoverflow.com/questions/36829837/native-android-webrtc-application-development).
+Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC) and [/questions/36829837/native-android-webrtc-application-development](http://stackoverflow.com/questions/36829837/native-android-webrtc-application-development) that leads to one year old [Introduction to WebRTC](https://tech.appear.in/2015/05/25/Introduction-to-WebRTC-on-Android/).
+
+Official [chromium example](https://chromium.googlesource.com/external/webrtc/+/master/webrtc/examples/androidapp/).
 
 WebRTC Client library
 -------------------------
@@ -17,6 +19,9 @@ inbrowser => https://github.com/feross/simple-peer/blob/master/README.md
 android => http://mvnrepository.com/artifact/io.pristine/libjingle_peerconnection/7113
 
 ```java
+/*
+http://stackoverflow.com/questions/36829837/native-android-webrtc-application-development/36917339#36917339
+*/
 compile 'io.pristine:libjingle:9694@aar'
 ```
 
