@@ -2,12 +2,14 @@ To be worked on autumm 2016 -
 
 NOTICE: **Moved to [another repository](https://notabug.org/aleph/socket.io-p2p-client-java) due techy args on [libre as in free software](http://libreboot.org/github/)!!!**
 
+NOTICE: july 2016 [pchab Android RTC](https://github.com/pchab/AndroidRTC)!!!
+
 Goal
 --------------
 
 Current goal is to add some extension to [socket.io-client-java](https://github.com/socketio/socket.io-client-java) just to parse [Javascript P2P client](https://github.com/aleph1888/socket.io-p2p). Same way as it is done in original.
 
-Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC) and [OpenTok](https://github.com/opentok/OpenTokRTC).
+Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC) and [/questions/36829837/native-android-webrtc-application-development](http://stackoverflow.com/questions/36829837/native-android-webrtc-application-development).
 
 WebRTC Client library
 -------------------------
@@ -17,6 +19,10 @@ android => http://mvnrepository.com/artifact/io.pristine/libjingle_peerconnectio
 ```java
 compile 'io.pristine:libjingle:9694@aar'
 ```
+
+Or consider to use native API such as [webrtc-build-scripts](https://github.com/pristineio/webrtc-build-scripts).
+
+See nice tutorial on [Building a WebRTC Client for Android](http://simonguest.com/2013/08/06/building-a-webrtc-client-for-android/) blog post.
 
 WebRTC generic events interface
 ------------------------------------
