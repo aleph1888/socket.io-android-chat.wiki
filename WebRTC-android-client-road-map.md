@@ -222,4 +222,4 @@ document.addEventListener('DOMContentLoaded', init, false)
 
 Building plan
 ----------------------------------
-By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket.IO Java client folder Socket-p2p-library [client](https://notabug.org/aleph/socket.io-p2p-client-java/src/master/src/main/java/io/socket/client).
+By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket-p2p-library folder [client](https://notabug.org/aleph/socket.io-p2p-client-java/src/master/src/main/java/io/socket/client) we will map properties and events.
