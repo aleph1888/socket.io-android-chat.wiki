@@ -1,3 +1,10 @@
+To be worked on autumm 2016 -
+
+** Moved to [another repository](https://notabug.org/aleph/socket.io-p2p-client-java) due techy things on [libre as in free software](http://libreboot.org/github/).**
+
+Goal
+--------------
+
 Current goal is to add some extension to [socket.io-client-java](https://github.com/socketio/socket.io-client-java) just to parse [Javascript P2P client](https://github.com/aleph1888/socket.io-p2p). Same way as it is done in original.
 
 Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC).
@@ -215,4 +222,4 @@ document.addEventListener('DOMContentLoaded', init, false)
 
 Building plan
 ----------------------------------
-By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket.IO Java client, we are going to build [IOSocketP2P]().
+By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket.IO Java client folder Socket-p2p-library [client](https://notabug.org/aleph/socket.io-p2p-client-java/src/master/src/main/java/io/socket/client).
