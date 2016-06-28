@@ -234,4 +234,6 @@ document.addEventListener('DOMContentLoaded', init, false)
 
 Building plan
 ----------------------------------
-By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket-p2p-library folder [client](https://notabug.org/aleph/socket.io-p2p-client-java/src/master/src/main/java/io/socket/client) we will map properties and events.
+By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket-p2p-library folder [client](https://notabug.org/aleph/socket.io-p2p-client-java/src/master/src/main/java/io/socket/client) we will map properties and events. This journey should path very close to [WebRtcClient.java](https://github.com/pchab/AndroidRTC/blob/android-studio/webrtc-client/src/main/java/fr/pchab/webrtcclient/WebRtcClient.java) and [PeerConnectionParameters.java](https://github.com/pchab/AndroidRTC/blob/android-studio/webrtc-client/src/main/java/fr/pchab/webrtcclient/PeerConnectionParameters.java).
+
+So see you on the road!
