@@ -23,12 +23,12 @@ public class RTCListener {
     }
 
     @Override
-    public void onPeerStatusChanged(PnPeer peer) {
+    public void onPeerStatusChanged(Peer peer) {
         Log.i("RTCListener", "OnPeerStatusChanged - " + peer.toString());
     }
 
     @Override
-    public void onPeerConnectionClosed(PnPeer peer) {
+    public void onPeerConnectionClosed(Peer peer) {
         Log.i("RTCListener", "OnPeerConnectionClosed - " + peer.toString());
     }
 
@@ -38,22 +38,22 @@ public class RTCListener {
     }
 
     @Override
-    public void onAddRemoteStream(MediaStream remoteStream, PnPeer peer) {
+    public void onAddRemoteStream(MediaStream remoteStream, Peer peer) {
         Log.i("RTCListener", "OnAddRemoteStream - " + peer.toString());
     }
 
     @Override
-    public void onRemoveRemoteStream(MediaStream remoteStream, PnPeer peer) {
+    public void onRemoveRemoteStream(MediaStream remoteStream, Peer peer) {
         Log.i("RTCListener", "OnRemoveRemoteStream - " + peer.toString());
     }
 
     @Override
-    public void onMessage(PnPeer peer, Object message) {
+    public void onMessage(Peer peer, Object message) {
         Log.i("RTCListener", "OnMessage - " + message.toString());
     }
 
     @Override
-    public void onDebug(PnRTCMessage message) {
+    public void onDebug(RTCMessage message) {
         Log.i("RTCListener", "OnDebug - " + message.getMessage());
     }
 }
