@@ -16,7 +16,7 @@ Official [chromium example](https://chromium.googlesource.com/external/webrtc/+/
 WebRTC Client library
 -------------------------
 inbrowser => https://github.com/feross/simple-peer/blob/master/README.md
-android => http://mvnrepository.com/artifact/io.pristine/libjingle_peerconnection/7113
+android => https://mvnrepository.com/artifact/io.pristine
 
 ```java
 /*
