@@ -1,4 +1,6 @@
-Inspired by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC).
+Current goal is to add some extension to [socket.io-client-java](https://github.com/socketio/socket.io-client-java) just to parse [Javascript P2P client](https://github.com/aleph1888/socket.io-p2p). Same way as it is done in original.
+
+Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC).
 
 WebRTC Client library
 -------------------------
@@ -210,3 +212,7 @@ function init () {
 
 document.addEventListener('DOMContentLoaded', init, false)
 ```
+
+Building plan
+----------------------------------
+By forking [IOSocket](https://github.com/socketio/socket.io-client-java/blob/master/src/main/java/io/socket/client/Socket.java) on regular Socket.IO Java client, we are going to build [IOSocketP2P]().
