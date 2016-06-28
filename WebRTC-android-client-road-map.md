@@ -7,7 +7,7 @@ Goal
 
 Current goal is to add some extension to [socket.io-client-java](https://github.com/socketio/socket.io-client-java) just to parse [Javascript P2P client](https://github.com/aleph1888/socket.io-p2p). Same way as it is done in original.
 
-Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC).
+Inspired also by [GleasonK-AndroidRTC](https://github.com/GleasonK/AndroidRTC) and [OpenTok](https://github.com/opentok/OpenTokRTC).
 
 WebRTC Client library
 -------------------------
