@@ -1,6 +1,6 @@
 To be worked on autumm 2016 -
 
-** Moved to [another repository](https://notabug.org/aleph/socket.io-p2p-client-java) due techy things on [libre as in free software](http://libreboot.org/github/).**
+NOTICE: **Moved to [another repository](https://notabug.org/aleph/socket.io-p2p-client-java) due techy args on [libre as in free software](http://libreboot.org/github/)!!!**
 
 Goal
 --------------
